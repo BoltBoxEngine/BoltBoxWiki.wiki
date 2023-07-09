@@ -1,1 +1,1 @@
-Welcome to the BoltBoxWiki wiki!
+Welcome to the BoltBox wiki!
