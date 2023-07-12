@@ -11,3 +11,5 @@ These callback functions are specified to the server through the defineCallback 
 ```js
 defineCallback(messageCallback, userMessageCallback);
 ```
+
+These functions can be defined through the BoltBoxGame constructor aswell or through this function, however it is highly encouraged that they are definied through the constructor.
