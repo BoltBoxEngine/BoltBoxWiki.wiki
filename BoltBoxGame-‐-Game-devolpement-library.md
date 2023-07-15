@@ -13,3 +13,14 @@ defineCallback(messageCallback, userMessageCallback);
 ```
 
 These functions can be defined through the BoltBoxGame constructor aswell or through this function, however it is highly encouraged that they are definied through the constructor.
+
+To start creating a new BoltBox game first run 
+```
+npm init
+```
+
+Then inside the generated package.json file add a new line that says
+```JSON
+"game": true
+```
+This will allow BoltBox to find the game when scanning through node_modules.
